@@ -1,4 +1,4 @@
-# 全网热点https://allhot.top
+# 全网热点https://allnet.hot
 # 用户使用手册
 
 ## 目录
